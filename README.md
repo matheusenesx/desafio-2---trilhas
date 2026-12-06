@@ -116,7 +116,7 @@ No mesmo formato, o teste de turnos (manhã × noite) deu p ≈ 0,67: **não rej
 - gerar vários gráficos padronizados e deixar o raciocínio, o código e os resultados juntos no mesmo documento.
 
 **Como a equipe dividiu o trabalho:**
-_(Matheus e Gustavo: escrevam aqui, em 2 ou 3 frases, quem fez o quê. Por exemplo: quem cuidou da limpeza da base, quem escreveu as análises e quem montou o README e o repositório.)_
+_O Matheus ficou responsável pela preparação dos dados: ele identificou as linhas repetidas, as categorias escritas de formas diferentes, os valores ausentes e as idades impossíveis, e fez a limpeza. O Gustavo ficou responsável pelas análises e pelo teste de hipótese: ele calculou as estatísticas, montou os gráficos e interpretou o valor-p. Os dois escolheram a base e as perguntas juntos, revisaram o notebook um do outro e escreveram o README e as conclusões em conjunto._
 
 ---
 
